@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qiblah — Privacy Policy</title>
+    <style>
+        :root {
+            --bg: #0f1724;
+            --card: #182030;
+            --gold: #d4a843;
+            --text: #e0e0e0;
+            --muted: #8899aa;
+            --border: #2a3444;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .lang-switch button {
+            background: var(--card);
+            color: var(--gold);
+            border: 1px solid var(--border);
+            padding: 8px 20px;
+            margin: 0 4px;
+            border-radius: 8px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .lang-switch button:hover,
+        .lang-switch button.active {
+            background: var(--gold);
+            color: var(--bg);
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--gold);
+            margin-bottom: 4px;
+        }
+        .updated {
+            font-size: 14px;
+            color: var(--muted);
+            margin-bottom: 32px;
+        }
+        h2 {
+            font-size: 18px;
+            color: var(--gold);
+            margin-top: 28px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+        .section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-bottom: 16px;
+        }
+        a { color: var(--gold); }
+        .hidden { display: none; }
+
+        [dir="rtl"] ul { padding-right: 20px; padding-left: 0; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-switch">
+        <button id="btn-en" class="active" onclick="showLang('en')">English</button>
+        <button id="btn-ar" onclick="showLang('ar')">العربية</button>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="lang-en">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: May 8, 2026</p>
+
+        <div class="section">
+            <h2>Information We Collect</h2>
+            <p>Qiblah does not collect, store, or transmit any personal data to external servers. The app operates entirely on your device.</p>
+        </div>
+
+        <div class="section">
+            <h2>Location Data</h2>
+            <p>The app requests access to your device's location to:</p>
+            <ul>
+                <li>Calculate the Qibla direction from your current position</li>
+                <li>Determine accurate prayer times based on your geographic coordinates</li>
+                <li>Find nearby mosques</li>
+            </ul>
+            <p>Your location data is processed locally on your device and is never sent to any server, third party, or external service. Location data is not stored beyond the current session.</p>
+        </div>
+
+        <div class="section">
+            <h2>Camera Access</h2>
+            <p>The app requests camera access solely to provide the Augmented Reality (AR) Qibla direction feature on iPhone. Camera data is processed in real time on your device and is never recorded, stored, or transmitted.</p>
+        </div>
+
+        <div class="section">
+            <h2>Compass and Motion Data</h2>
+            <p>The app uses your device's compass and motion sensors to determine heading direction for the Qibla compass. This data is processed locally and is not stored or shared.</p>
+        </div>
+
+        <div class="section">
+            <h2>Notifications</h2>
+            <p>The app may request permission to send local notifications for prayer time reminders, Iqama alerts, and Ramadan reminders (Suhoor, Iftar, hydration). All notifications are scheduled locally on your device. No notification data is sent to external servers.</p>
+        </div>
+
+        <div class="section">
+            <h2>Data Storage</h2>
+            <p>Your preferences and settings (calculation method, notification preferences, Iqama times, prayer tracker data, and Tasbeeh count) are stored locally on your device using UserDefaults and App Groups for widget and Apple Watch synchronization. This data never leaves your device.</p>
+        </div>
+
+        <div class="section">
+            <h2>Third-Party Services</h2>
+            <p>Qiblah does not use any third-party analytics, advertising, tracking, or data collection services. The app does not contain ads.</p>
+        </div>
+
+        <div class="section">
+            <h2>Apple Services</h2>
+            <p>The app uses the following Apple frameworks that may process data locally:</p>
+            <ul>
+                <li>MapKit for mosque search and map display</li>
+                <li>ARKit for augmented reality features</li>
+                <li>ActivityKit for Live Activities and Dynamic Island</li>
+                <li>WidgetKit for Home Screen and Watch Face widgets</li>
+            </ul>
+            <p>These services operate under Apple's own privacy policy.</p>
+        </div>
+
+        <div class="section">
+            <h2>Children's Privacy</h2>
+            <p>Qiblah does not knowingly collect any personal information from children. The app does not require an account or collect any personal data from any user.</p>
+        </div>
+
+        <div class="section">
+            <h2>Data Sharing</h2>
+            <p>Qiblah does not share, sell, rent, or trade any user data with any third party. There is no data to share because no personal data is collected.</p>
+        </div>
+
+        <div class="section">
+            <h2>Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time. Any changes will be reflected by updating the "Last updated" date at the top of this page.</p>
+        </div>
+
+        <div class="section">
+            <h2>Contact</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us at:<br>
+            <a href="mailto:qiblahapp@icloud.com">qiblahapp@icloud.com</a></p>
+        </div>
+    </div>
+
+    <!-- ARABIC -->
+    <div id="lang-ar" class="hidden" dir="rtl" lang="ar">
+        <h1>سياسة الخصوصية</h1>
+        <p class="updated">آخر تحديث: 8 مايو 2026</p>
+
+        <div class="section">
+            <h2>المعلومات التي نجمعها</h2>
+            <p>لا يقوم تطبيق قبلة بجمع أو تخزين أو إرسال أي بيانات شخصية إلى خوادم خارجية. يعمل التطبيق بالكامل على جهازك.</p>
+        </div>
+
+        <div class="section">
+            <h2>بيانات الموقع</h2>
+            <p>يطلب التطبيق الوصول إلى موقع جهازك من أجل:</p>
+            <ul>
+                <li>حساب اتجاه القبلة من موقعك الحالي</li>
+                <li>تحديد مواقيت الصلاة الدقيقة بناءً على إحداثياتك الجغرافية</li>
+                <li>البحث عن المساجد القريبة</li>
+            </ul>
+            <p>تتم معالجة بيانات موقعك محلياً على جهازك ولا يتم إرسالها أبداً إلى أي خادم أو طرف ثالث أو خدمة خارجية. لا يتم تخزين بيانات الموقع بعد انتهاء الجلسة الحالية.</p>
+        </div>
+
+        <div class="section">
+            <h2>الوصول إلى الكاميرا</h2>
+            <p>يطلب التطبيق الوصول إلى الكاميرا فقط لتوفير ميزة اتجاه القبلة بالواقع المعزز على iPhone. تتم معالجة بيانات الكاميرا مباشرة على جهازك ولا يتم تسجيلها أو تخزينها أو إرسالها.</p>
+        </div>
+
+        <div class="section">
+            <h2>بيانات البوصلة والحركة</h2>
+            <p>يستخدم التطبيق بوصلة جهازك ومستشعرات الحركة لتحديد اتجاه بوصلة القبلة. تتم معالجة هذه البيانات محلياً ولا يتم تخزينها أو مشاركتها.</p>
+        </div>
+
+        <div class="section">
+            <h2>الإشعارات</h2>
+            <p>قد يطلب التطبيق إذناً لإرسال إشعارات محلية لتذكيرات أوقات الصلاة وتنبيهات الإقامة وتذكيرات رمضان (السحور والإفطار وشرب الماء). تتم جدولة جميع الإشعارات محلياً على جهازك. لا يتم إرسال أي بيانات إشعارات إلى خوادم خارجية.</p>
+        </div>
+
+        <div class="section">
+            <h2>تخزين البيانات</h2>
+            <p>يتم تخزين تفضيلاتك وإعداداتك (طريقة الحساب، تفضيلات الإشعارات، أوقات الإقامة، متابعة الصلوات، وعداد التسبيح) محلياً على جهازك باستخدام UserDefaults ومجموعات التطبيقات لمزامنة الودجات وساعة Apple. لا تغادر هذه البيانات جهازك أبداً.</p>
+        </div>
+
+        <div class="section">
+            <h2>خدمات الطرف الثالث</h2>
+            <p>لا يستخدم تطبيق قبلة أي خدمات تحليلات أو إعلانات أو تتبع أو جمع بيانات من أطراف ثالثة. لا يحتوي التطبيق على إعلانات.</p>
+        </div>
+
+        <div class="section">
+            <h2>خدمات Apple</h2>
+            <p>يستخدم التطبيق أُطر عمل Apple التالية التي قد تعالج البيانات محلياً:</p>
+            <ul>
+                <li>MapKit للبحث عن المساجد وعرض الخريطة</li>
+                <li>ARKit لميزات الواقع المعزز</li>
+                <li>ActivityKit للأنشطة الحية والجزيرة الديناميكية</li>
+                <li>WidgetKit لودجات الشاشة الرئيسية وواجهة الساعة</li>
+            </ul>
+            <p>تعمل هذه الخدمات وفقاً لسياسة خصوصية Apple الخاصة.</p>
+        </div>
+
+        <div class="section">
+            <h2>خصوصية الأطفال</h2>
+            <p>لا يقوم تطبيق قبلة بجمع أي معلومات شخصية من الأطفال عن علم. لا يتطلب التطبيق حساباً ولا يجمع أي بيانات شخصية من أي مستخدم.</p>
+        </div>
+
+        <div class="section">
+            <h2>مشاركة البيانات</h2>
+            <p>لا يقوم تطبيق قبلة بمشاركة أو بيع أو تأجير أو تبادل أي بيانات مستخدم مع أي طرف ثالث. لا توجد بيانات لمشاركتها لأنه لا يتم جمع أي بيانات شخصية.</p>
+        </div>
+
+        <div class="section">
+            <h2>التغييرات على سياسة الخصوصية</h2>
+            <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. ستنعكس أي تغييرات بتحديث تاريخ "آخر تحديث" في أعلى هذه الصفحة.</p>
+        </div>
+
+        <div class="section">
+            <h2>التواصل</h2>
+            <p>إذا كانت لديك أي أسئلة حول سياسة الخصوصية هذه، يرجى التواصل معنا على:<br>
+            <a href="mailto:qiblahapp@icloud.com">qiblahapp@icloud.com</a></p>
+        </div>
+    </div>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+        document.getElementById('lang-ar').classList.toggle('hidden', lang !== 'ar');
+        document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+        document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
+    }
+</script>
+
+</body>
+</html>
